@@ -64,7 +64,9 @@ export const buildCardContent = ( {
 
 	const card = [
 		...art,
-		hr, heading, hr,
+		hr,
+		heading,
+		hr,
 		...formattedInfo,
 		bio
 	];
