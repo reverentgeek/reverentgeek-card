@@ -199,8 +199,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0
       eslint-config-reverentgeek:
-        specifier: ^7.2.9
-        version: 7.2.9(eslint@10.17.0)
+        specifier: ^7.2.10
+        version: 7.2.10(eslint@10.17.0)
 
 packages:
 
@@ -281,8 +281,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@stylistic/eslint-plugin@6.1.1':
-    resolution: {integrity: sha512-PAMvigVKqKJyZs1swJiQzp4dQ9AmsUTdx79VnQ3MSymN6fuyVEeV1nCTy0pvCW5TZJ/5YZdmnrHxT5y/Wvba2A==}
+  '@stylistic/eslint-plugin@6.1.2':
+    resolution: {integrity: sha512-U3zYQc9E3MrVRhL9sl8xzR7qpde3qE6aD6kEPrIQy8nDtuLNUbZCyAqs3/I8RZkES4b91UCU+WPFUvJ5Zdr93A==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -391,8 +391,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-reverentgeek@7.2.9:
-    resolution: {integrity: sha512-k+cDfRa8z8VA5EtRK71SJJG0X5yEPPwdkiC+R2FY3CpLnPgBKAXa4Mq3AZsclm9IGL1T/JgryZT+6ajSghVgzw==}
+  eslint-config-reverentgeek@7.2.10:
+    resolution: {integrity: sha512-lmwuf57jVCMZGTy80g+BzkHFq++06uR2Z5Ig3Ga2pATywLrLRMmyAiQiF7W/fu0KW+WuZO/J53JWaMOJVvcW3w==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       eslint: '>=10.0.0'
@@ -454,8 +454,8 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  fast-deep-equal@3.1.3:
-    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+  fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
 
   fast-json-stable-stringify@2.1.0:
     resolution: {integrity: sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw==}
@@ -758,7 +758,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@stylistic/eslint-plugin@6.1.1(eslint@10.17.0)':
+  '@stylistic/eslint-plugin@6.1.2(eslint@10.17.0)':
     dependencies:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
@@ -788,7 +788,7 @@ snapshots:
 
   ajv@6.15.1:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
@@ -853,10 +853,10 @@ snapshots:
       eslint: 10.17.0
       semver: 7.8.6
 
-  eslint-config-reverentgeek@7.2.9(eslint@10.17.0):
+  eslint-config-reverentgeek@7.2.10(eslint@10.17.0):
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0)
-      '@stylistic/eslint-plugin': 6.1.1(eslint@10.17.0)
+      '@stylistic/eslint-plugin': 6.1.2(eslint@10.17.0)
       eslint: 10.17.0
       eslint-plugin-n: 18.6.0(eslint@10.17.0)
       globals: 17.15.1
@@ -915,7 +915,7 @@ snapshots:
       espree: 11.2.0
       esquery: 1.7.0
       esutils: 2.0.3
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       file-entry-cache: 11.1.7
       find-up: 5.0.0
       glob-parent: 6.0.2
@@ -943,7 +943,7 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  fast-deep-equal@3.1.3: {}
+  fast-deep-equal@3.1.5: {}
 
   fast-json-stable-stringify@2.1.0: {}
 
